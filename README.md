@@ -96,3 +96,5 @@ Resume Builder/
 
 ## License
 This project is licensed under the MIT License.
+
+<!-- Automated daily README check: 2026-12-17. First line: "# Resume Builder". -->
